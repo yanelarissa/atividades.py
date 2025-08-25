@@ -1,0 +1,17 @@
+soma = 0
+num = int(input("Digite um número (0 para sair): "))
+
+while num != 0:
+    soma += num
+    num = int(input("Digite um número (0 para sair): "))
+
+print("A soma dos números digitados é:", soma)
+
+
+respostas:
+Digite um número (0 para sair): 5
+Digite um número (0 para sair): 8
+Digite um número (0 para sair): 4
+Digite um número (0 para sair): 6
+Digite um número (0 para sair): 0
+A soma dos números digitados é: 23
